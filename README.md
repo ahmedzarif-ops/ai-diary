@@ -8,10 +8,10 @@ That is one of the mistakes this tool looks for. Claude Code keeps a log of ever
 
 ## The easy way: let Claude Code run it
 
-1. Download the zip and open it. You get a folder named `ai-diary`.
+1. Press the green **Code** button on this page, pick **Download ZIP** and open it. You get a folder named `ai-diary-main`.
 2. Paste this into Claude Code:
 
-   > In my Downloads folder there is a folder named ai-diary. Read the files in it and tell me if it is safe. If I say yes, copy it to my Claude Code skills folder.
+   > In my Downloads folder there is a folder named ai-diary-main. Read the files in it and tell me if it is safe. If I say yes, copy it to my Claude Code skills folder and name it ai-diary.
 
 3. Start a new chat and type: **show me my AI diary**. Claude Code may ask if it can run the file.
 
@@ -20,7 +20,7 @@ That is one of the mistakes this tool looks for. Claude Code keeps a log of ever
 ## Without the skill
 
 1. Open the Terminal app. On a Mac: press Command and Space, type Terminal, press Enter.
-2. Type `cd ` with a space after it, drag the `ai-diary` folder into the window, and press Enter.
+2. Type `cd ` with a space after it, drag the `ai-diary-main` folder into the window, and press Enter.
 3. Type this and press Enter:
 
     ```
